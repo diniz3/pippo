@@ -3,6 +3,143 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34056",
+      "title": "Rayman Legends Retold Deluxe Edition",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Rayman_Legends_Retold_DE.avif",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA34056, v01.000, EUR, 4.xx BackPort\nSize: 47GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI; DLC: DUPLEX\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included.",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/NHWgK3_m#DataNodes"
+        },
+        {
+          "name": "DLC - DataVault",
+          "url": "https://link-vault.org/c/NHWgK3_m#DataVaults"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/s9rtNrPS#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/s9rtNrPS#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/s9rtNrPS#DataNodes"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/s9rtNrPS#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/0ES5vAj5#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/0ES5vAj5#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/0ES5vAj5#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/0ES5vAj5#DataVaults"
+        }
+      ],
+      "sizeBytes": 50465865728
+    },
+    {
+      "titleId": "PPSA03618",
+      "title": "The Chant",
+      "version": "v01.005",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/The_Chant.jpg",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA03618, v01.005, EUR, DLCs Merged, 4.xx BackPort\nSize: 60GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/dPtZi6Bj#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/dPtZi6Bj#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/dPtZi6Bj#DataNodes"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/dPtZi6Bj#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/LQXnaUBh#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/LQXnaUBh#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/LQXnaUBh#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/LQXnaUBh#DataVaults"
+        }
+      ],
+      "sizeBytes": 64424509440
+    },
+    {
+      "titleId": "PPSA24003",
+      "title": "Dying Light The Beast Definitive Edition",
+      "version": "v01.007.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Dying_Light_The_Beast_Definitive_Edition.webp",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA24003, v01.007.001, EUR, DLCs Merged, 4.xx BackPort\nSize: 61GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: DecKerr97\nHow to play: Note: All Langs are now included. FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+      "downloadLinks": [
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/zTP0Zksr#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/zTP0Zksr#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/zTP0Zksr#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/zTP0Zksr#VikingFile"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/4NtOcIBZ#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/4NtOcIBZ#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/4NtOcIBZ#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/4NtOcIBZ#FileKeeper"
+        }
+      ],
+      "sizeBytes": 65498251264
+    },
+    {
       "titleId": "PPSA28158",
       "title": "Spiritfall",
       "version": "v01.001",
@@ -11465,57 +11602,6 @@
       "sizeBytes": 136365211648
     },
     {
-      "titleId": "PPSA24003",
-      "title": "Dying Light The Beast",
-      "version": "v01.007.001",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Dying_Light_The_Beast.webp",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA24003, v01.007.001, EUR, 4.xx BackPort\nSize: 53GB\nCredits: Files: DecKerr97; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. Base FPKG & Dump are 11.xx, separated BackPort for 4.xx+ included. If no Audio set English as your Console Language.",
-      "downloadLinks": [
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/jdR44xvK#DataNodes"
-        },
-        {
-          "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/jdR44xvK#FileKeeper"
-        },
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/jdR44xvK#AkiraBox"
-        },
-        {
-          "name": "Dump - Filed",
-          "url": "https://link-vault.org/c/jdR44xvK#FileDitch"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/jdR44xvK#VikingFile"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://link-vault.org/c/UPwG3zLU#AkiraBox"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://link-vault.org/c/UPwG3zLU#VikingFile"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://link-vault.org/c/UPwG3zLU#DataNodes"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://link-vault.org/c/UPwG3zLU#FileKeeper"
-        },
-        {
-          "name": "Fpkg - Filed",
-          "url": "https://link-vault.org/c/UPwG3zLU#FileDitch"
-        }
-      ],
-      "sizeBytes": 56908316672
-    },
-    {
       "titleId": "PPSA06955",
       "title": "Granblue Fantasy Relink Special Edition",
       "version": "v02.000.006",
@@ -17871,37 +17957,6 @@
         }
       ],
       "sizeBytes": 10737418240
-    },
-    {
-      "titleId": "PPSA03618",
-      "title": "The Chant",
-      "version": "v01.000",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/The_Chant.jpg",
-      "description": "Tags: PPSA03618, v01.000, EUR, 4.xx BackPort\nSize: 50GB\nCredits: Files: DUPLEX & C4our20 & TRIFECTA; Backport: DUPLEX & C4our20 & TRIFECTA",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/qLQ36qaEPm19/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/c9aVfQtZjm"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/m0ht91hmhtwr"
-        },
-        {
-          "name": "FileKeeper",
-          "url": "https://filekeeper.net/cw2o0sqpmkzv"
-        },
-        {
-          "name": "DataVault",
-          "url": "https://datavaults.co/0kaklzzsw9eg"
-        }
-      ],
-      "sizeBytes": 53687091200
     },
     {
       "titleId": "PPSA22914",
@@ -35831,5 +35886,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-05T05:39:20.253Z"
+  "_generated": "2026-12-06T05:20:20.817Z"
 }
