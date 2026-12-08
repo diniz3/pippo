@@ -3,6 +3,100 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA28864",
+      "title": "Edge Of Memories Deluxe Edition",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Edge_Of_Memories_DE.avif",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA28864, v01.000, EUR, 4.xx BackPort\nSize: 35GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI; DLC: DUPLEX\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/hY-K49kn#DataNodes"
+        },
+        {
+          "name": "DLC - DataVault",
+          "url": "https://link-vault.org/c/hY-K49kn#DataVaults"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/qF8zxqLe#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/qF8zxqLe#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/qF8zxqLe#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/qF8zxqLe#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/U0xwlFNE#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/U0xwlFNE#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/U0xwlFNE#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/U0xwlFNE#FileKeeper"
+        }
+      ],
+      "sizeBytes": 37580963840
+    },
+    {
+      "titleId": "PPSA25907",
+      "title": "Hela",
+      "version": "v02.001.002",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Hela.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25907, v02.001.002, EUR, 4.xx BackPort + 5.xx BackPort\nSize: 11GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated 4.xx BackPort, Pro Fix & Original Files PKG included.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/SKB8CHPf#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/SKB8CHPf#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/SKB8CHPf#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/SKB8CHPf#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/p-um4lOl#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/p-um4lOl#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/p-um4lOl#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/p-um4lOl#FileKeeper"
+        }
+      ],
+      "sizeBytes": 11811160064
+    },
+    {
       "titleId": "PPSA15210",
       "title": "DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition",
       "version": "v03.000.005",
@@ -35984,5 +36078,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-07T05:44:00.003Z"
+  "_generated": "2026-12-08T09:24:45.772Z"
 }
