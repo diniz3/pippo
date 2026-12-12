@@ -3,6 +3,104 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA29381",
+      "title": "ANOMALITH Deluxe Edition",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/ANOMALITH_DE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA29381, v01.001, USA, DLCs Merged, 4.xx BackPort\nSize: 20GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI; DLC: PuCDoN\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/re5F5J9I#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/re5F5J9I#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/re5F5J9I#DataNodes"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/re5F5J9I#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/WLk7Jele#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/WLk7Jele#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/WLk7Jele#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/WLk7Jele#DataVaults"
+        }
+      ],
+      "sizeBytes": 21474836480
+    },
+    {
+      "titleId": "PPSA17599",
+      "title": "Clair Obscur Expedition 33 Deluxe Edition",
+      "version": "v01.500.600",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Clair_Obscur_Expedition_33_DE.avif",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA17599, v01.500.600, EUR, 4.xx BackPort\nSize: 77GB\nCredits: Files: Xan; Backport: DecKerr97 GUI; DLC: Pkykzhack\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/EzwJm2Ye#DataNodes"
+        },
+        {
+          "name": "DLC - DataVault",
+          "url": "https://link-vault.org/c/EzwJm2Ye#DataVaults"
+        },
+        {
+          "name": "DLC - VikingFile",
+          "url": "https://vikingfile.com/f/a5YvP81umW"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/4UrZuRUO#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/4UrZuRUO#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/4UrZuRUO#DataNodes"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/4UrZuRUO#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/kWjIGRR2#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/kWjIGRR2#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/kWjIGRR2#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/kWjIGRR2#DataVaults"
+        }
+      ],
+      "sizeBytes": 82678120448
+    },
+    {
       "titleId": "PPSA17911",
       "title": "Way of the Hunter 2",
       "version": "v01.000",
@@ -33432,49 +33530,6 @@
       "sizeBytes": 36507222016
     },
     {
-      "titleId": "PPSA17599",
-      "title": "Clair Obscur: Expedition 33",
-      "version": "v01.500.300",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Clair_Obscur_Expedition_33.avif",
-      "description": "Builds: Standard 9.xx, 4.xx BackPort, DLC\nTags: PPSA17599, v01.500.300, EUR, Standard (9.xx) + 4.xx BackPork\nSize: 72GB\nCredits: Files: High-Speed007; Backport: BestPig; DLC: Pkykzhack",
-      "downloadLinks": [
-        {
-          "name": "Standard 9.xx - AkiraBox",
-          "url": "https://akirabox.com/0KezkANxjmD1/file"
-        },
-        {
-          "name": "Standard 9.xx - VikingFile",
-          "url": "https://vikingfile.com/f/IVEzzfBmIg"
-        },
-        {
-          "name": "Standard 9.xx - DataNodes",
-          "url": "https://datanodes.to/20aphltnti9d"
-        },
-        {
-          "name": "4.xx BackPort - AkiraBox",
-          "url": "https://akirabox.com/obj3jlBdrGDx/file"
-        },
-        {
-          "name": "4.xx BackPort - VikingFile",
-          "url": "https://vikingfile.com/f/VoFv3Fo5uU"
-        },
-        {
-          "name": "4.xx BackPort - DataNodes",
-          "url": "https://datanodes.to/5tx5obegspdu"
-        },
-        {
-          "name": "DLC - AkiraBox",
-          "url": "https://akirabox.com/0KezkAoe2mD1/file"
-        },
-        {
-          "name": "DLC - VikingFile",
-          "url": "https://vikingfile.com/f/a5YvP81umW"
-        }
-      ],
-      "sizeBytes": 77309411328
-    },
-    {
       "titleId": "PPSA17942",
       "title": "Dragon Quest VII Reimagined",
       "version": "v01.001",
@@ -36559,5 +36614,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-11T13:12:44.799Z"
+  "_generated": "2026-12-12T13:19:21.838Z"
 }
