@@ -3,6 +3,92 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA25391",
+      "title": "Scholars Mate",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Scholars_Mate.webp",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25391, v01.000, JPN, 4.xx BackPort\nSize: 9GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/KobN9-dD#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/KobN9-dD#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/KobN9-dD#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/KobN9-dD#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/Pn6Z5UXJ#FileKeeper"
+        }
+      ],
+      "sizeBytes": 9663676416
+    },
+    {
+      "titleId": "PPSA32313",
+      "title": "Project Songbird",
+      "version": "v02.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Project_Songbird.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA32313, v02.000, JPN, 4.xx BackPort\nSize: 8GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/Oq3vNGPW#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/Oq3vNGPW#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/Oq3vNGPW#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/Oq3vNGPW#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Puu98DPA#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Puu98DPA#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Puu98DPA#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/Puu98DPA#FileKeeper"
+        }
+      ],
+      "sizeBytes": 8589934592
+    },
+    {
       "titleId": "PPSA32745",
       "title": "Incantation",
       "version": "v01.000",
@@ -36786,5 +36872,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-14T11:57:58.639Z"
+  "_generated": "2026-12-15T17:56:39.639Z"
 }
