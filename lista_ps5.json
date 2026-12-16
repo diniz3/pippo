@@ -3,6 +3,92 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA36140",
+      "title": "The Legend of Heroes Trails to Azure",
+      "version": "v01.002.005",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_to_Azure.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA36140, v01.002.005, USA, 4.xx BackPort\nSize: 7GB\nCredits: Files: Xan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/1h1VdOtL#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/1h1VdOtL#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/1h1VdOtL#DataNodes"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/1h1VdOtL#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/605S6eCr#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/605S6eCr#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/605S6eCr#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/605S6eCr#DataVaults"
+        }
+      ],
+      "sizeBytes": 7516192768
+    },
+    {
+      "titleId": "PPSA18126",
+      "title": "Ancient Weapon Holly",
+      "version": "v01.200.002",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Ancient_Weapon_Holly.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA18126, v01.200.002, JPN, 4.xx BackPort\nSize: 681MB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/PZ7ynO6u#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/PZ7ynO6u#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/PZ7ynO6u#DataNodes"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/PZ7ynO6u#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Sa3mPXvX#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Sa3mPXvX#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Sa3mPXvX#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/Sa3mPXvX#DataVaults"
+        }
+      ],
+      "sizeBytes": 714080256
+    },
+    {
       "titleId": "PPSA25391",
       "title": "Scholars Mate",
       "version": "v01.000",
@@ -36872,5 +36958,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-15T17:56:39.639Z"
+  "_generated": "2026-12-16T10:48:02.448Z"
 }
