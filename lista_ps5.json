@@ -3,6 +3,53 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34579",
+      "title": "Phantom Blade Zero Deluxe Edition",
+      "version": "v01.304.642",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Phantom_Blade_Zero_DE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34579, v01.304.642, USA, DLCs Merged, 4.xx BackPort + 5.xx BackPort\nSize: 125GB\nCredits: Files: High-Speed007; Backport: DecKerr97; DLC: DecKerr97\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/2AzgkPtz#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/2AzgkPtz#DataNodes"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/2AzgkPtz#AkiraBox"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/2AzgkPtz#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/TV-kes9v#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/TV-kes9v#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/TV-kes9v#DataNodes"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/TV-kes9v#DataVaults"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/TV-kes9v#FileKeeper"
+        }
+      ],
+      "sizeBytes": 134217728000
+    },
+    {
       "titleId": "PPSA36140",
       "title": "The Legend of Heroes Trails to Azure",
       "version": "v01.002.005",
@@ -36958,5 +37005,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-17T04:16:31.253Z"
+  "_generated": "2026-12-18T03:37:26.728Z"
 }
