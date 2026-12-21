@@ -3,6 +3,49 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA01649",
+      "title": "Call of Duty Modern Warfare 4",
+      "version": "v01.113",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Call_of_Duty_MW4.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA01649, v01.113, USA, 4.xx BackPort\nSize: 127GB\nCredits: Files: High-Speed007 & PSVIETHOA; Backport: DecKerr97; DLC: High-Speed007 & PSVIETHOA\nHow to play: Note: Campaign Only. FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/5ciXnF3g#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/5ciXnF3g#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/5ciXnF3g#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/5ciXnF3g#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/O96nITsn#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/O96nITsn#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/O96nITsn#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/O96nITsn#FileKeeper"
+        }
+      ],
+      "sizeBytes": 136365211648
+    },
+    {
       "titleId": "PPSA36136",
       "title": "The Legend of Heroes Trails from Zero",
       "version": "v01.005.005",
@@ -37091,5 +37134,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-20T03:14:09.164Z"
+  "_generated": "2026-12-21T03:36:21.734Z"
 }
