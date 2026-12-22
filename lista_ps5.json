@@ -3,6 +3,178 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA34175",
+      "title": "Portrait of a Torn",
+      "version": "v01.003",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Portrait_of_a_Torn.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34175, v01.003, USA, 4.xx BackPort\nSize: 14GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/7bPMJovr#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/7bPMJovr#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/7bPMJovr#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/7bPMJovr#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/84DLihEp#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/84DLihEp#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/84DLihEp#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/84DLihEp#FileKeeper"
+        }
+      ],
+      "sizeBytes": 15032385536
+    },
+    {
+      "titleId": "PPSA25894",
+      "title": "Death end reQuest Code Z",
+      "version": "v01.002",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Death_end_reQuest_Code_Z.png",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25894, v01.002, USA, 4.xx BackPort\nSize: 6GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/rd0Uqkfc#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/rd0Uqkfc#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/rd0Uqkfc#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/rd0Uqkfc#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/FRjOY475#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/FRjOY475#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/FRjOY475#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/FRjOY475#FileKeeper"
+        }
+      ],
+      "sizeBytes": 6442450944
+    },
+    {
+      "titleId": "PPSA17791",
+      "title": "No Son Of Mine",
+      "version": "v01.000.002",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/No_Son_Of_Mine.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA17791, v01.000.002, EUR, 4.xx BackPort\nSize: 5GB\nCredits: Files: Scene; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/GNVOc76U#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/GNVOc76U#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/GNVOc76U#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/GNVOc76U#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/VWrocXk1#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/VWrocXk1#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/VWrocXk1#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/VWrocXk1#FileKeeper"
+        }
+      ],
+      "sizeBytes": 5368709120
+    },
+    {
+      "titleId": "PPSA16093",
+      "title": "GNOSIA",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/GNOSIA.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA16093, v01.001, ASIA, 4.xx BackPort\nSize: 1GB\nCredits: Files: Zhengpai Yanba; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 13.60, use Dump if you are above. About Dump: SDK is 6.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/7qOAIhhS#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/7qOAIhhS#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/7qOAIhhS#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/7qOAIhhS#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/uWMPuO2v#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/uWMPuO2v#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/uWMPuO2v#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/uWMPuO2v#FileKeeper"
+        }
+      ],
+      "sizeBytes": 1073741824
+    },
+    {
       "titleId": "PPSA01649",
       "title": "Call of Duty Modern Warfare 4",
       "version": "v01.113",
@@ -37134,5 +37306,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-21T03:36:21.734Z"
+  "_generated": "2026-12-22T05:09:15.485Z"
 }
