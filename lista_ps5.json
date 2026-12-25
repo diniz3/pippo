@@ -3,6 +3,104 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA20397",
+      "title": "Assassins Creed Shadows Premium Edition",
+      "version": "v01.023.086",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Assassins_Creed_Shadows_PE.avif",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA20397, v01.023.086, EUR, 4.xx BackPort\nSize: 331GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI; DLC: b0mba1992 & DUPLEX\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "DLC - FileKeeper",
+          "url": "https://link-vault.org/c/siZba1X2#FileKeeper"
+        },
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/siZba1X2#DataNodes"
+        },
+        {
+          "name": "DLC - DataVault",
+          "url": "https://link-vault.org/c/siZba1X2#DataVaults"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/zghHt87k#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/zghHt87k#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/zghHt87k#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/zghHt87k#AkiraBox"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/nadbSV3J#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/nadbSV3J#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/nadbSV3J#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/nadbSV3J#FileKeeper"
+        }
+      ],
+      "sizeBytes": 355408543744
+    },
+    {
+      "titleId": "PPSA07520",
+      "title": "Instant Sports All Stars",
+      "version": "v01.000.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Instant_Sports_All_Stars.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA07520, v01.000.001, USA, 4.xx and beyond\nSize: 1GB\nCredits: Files: Rapunzel\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/wZWualFM#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/wZWualFM#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/wZWualFM#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/wZWualFM#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/C3ZE8WHW#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/C3ZE8WHW#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/C3ZE8WHW#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/C3ZE8WHW#FileKeeper"
+        }
+      ],
+      "sizeBytes": 1073741824
+    },
+    {
       "titleId": "PPSA14002",
       "title": "Baldurs Gate 3 Deluxe Edition",
       "version": "v01.800.905",
@@ -15444,69 +15542,6 @@
         }
       ],
       "sizeBytes": 147102629888
-    },
-    {
-      "titleId": "PPSA20397",
-      "title": "Assassins Creed Shadows",
-      "version": "v01.019.076",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Assassins_Creed_Shadows.avif",
-      "description": "Builds: DLC, Fpkg\nTags: PPSA20397, v01.019.076, EUR, 4.xx BackPort\nSize: 294GB\nCredits: Files: DUPLEX & VanBuuren; Backport: DecKerr97; DLC: DUPLEX & VanBuuren\nHow to play: Audio 3D must be OFF or will crash on initial Settings. FPKG atm is only working up to 14.42, use exFAT if you are above.",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/QN9mEZRwR36d/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/R8VBC1Fjhp"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/v4om96ig02ge"
-        },
-        {
-          "name": "FileKeeper",
-          "url": "https://filekeeper.net/ez6pamsm0155"
-        },
-        {
-          "name": "DataVault",
-          "url": "https://datavaults.co/mr6royiaqwg0"
-        },
-        {
-          "name": "DLC - FileKeeper",
-          "url": "https://filekeeper.net/t89kg6vfktko"
-        },
-        {
-          "name": "DLC - DataNodes",
-          "url": "https://datanodes.to/ftbgwrowjlhc"
-        },
-        {
-          "name": "DLC - DataVault",
-          "url": "https://datavaults.co/cqhsvl7zxdyo"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://akirabox.com/LJlGn7L16m15/file"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://vikingfile.com/f/ju5I85iEtQ"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://datanodes.to/ht2eqdstpro2"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://filekeeper.net/fp7ewx9ucr4f"
-        },
-        {
-          "name": "Fpkg - DataVault",
-          "url": "https://datavaults.co/rk972p8c5rub"
-        }
-      ],
-      "sizeBytes": 315680096256
     },
     {
       "titleId": "PPSA07570",
@@ -37447,5 +37482,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-24T04:33:15.085Z"
+  "_generated": "2026-12-25T04:13:04.428Z"
 }
