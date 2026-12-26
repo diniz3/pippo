@@ -3,6 +3,135 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA01649",
+      "title": "Call of Duty Modern Warfare 4",
+      "version": "v01.113",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Call_of_Duty_MW4.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA01649, v01.113, USA, 4.xx BackPort\nSize: 141GB\nCredits: Files: High-Speed007 & PSVIETHOA & scbae80; Backport: DecKerr97; DLC: High-Speed007 & PSVIETHOA\nHow to play: Note: Campaign Only. All Langs added. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/IkbM9G1E#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/IkbM9G1E#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/IkbM9G1E#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/IkbM9G1E#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/VAVASg6S#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/VAVASg6S#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/VAVASg6S#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/VAVASg6S#FileKeeper"
+        }
+      ],
+      "sizeBytes": 151397597184
+    },
+    {
+      "titleId": "PPSA15185",
+      "title": "Vampire The Masquerade Bloodlines 2 Premium Edition",
+      "version": "v01.000.016",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Vampire_The_Masquerade_Bloodlines_2_PE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA15185, v01.000.016, EUR, DLCs Merged, 4.xx BackPort\nSize: 20GB\nCredits: Files: Drakull_real; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: Note: Italian Mod added. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/muFeRaL7#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/muFeRaL7#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/muFeRaL7#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/muFeRaL7#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/muFeRaL7#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/muFeRaL7#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/muFeRaL7#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/muFeRaL7#FileKeeper"
+        }
+      ],
+      "sizeBytes": 21474836480
+    },
+    {
+      "titleId": "PPSA34342",
+      "title": "Nickelodeon Extreme Tennis Next",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Nickelodeon_Extreme_Tennis_Next.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34342, v01.001, EUR, 4.xx BackPort\nSize: 3GB\nCredits: Files: Rapunzel; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/hxJ0yTGh#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/hxJ0yTGh#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/hxJ0yTGh#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/hxJ0yTGh#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/hrafEnTV#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/hrafEnTV#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/hrafEnTV#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/hrafEnTV#FileKeeper"
+        }
+      ],
+      "sizeBytes": 3221225472
+    },
+    {
       "titleId": "PPSA20397",
       "title": "Assassins Creed Shadows Premium Edition",
       "version": "v01.023.086",
@@ -235,7 +364,7 @@
       "version": "v01.070",
       "category": "game",
       "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Cricket_26.jpg",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA28053, v01.070, EUR, 4.xx BackPort\nSize: 174GB\nCredits: Files: iumerarmaghan; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA28053, v01.070, EUR, 4.xx BackPort\nSize: 174GB\nCredits: Files: iumerarmaghan & Modded_Lonewolf; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 4.xx, BackPort already included. About FPKG: BackPort already included on Base.",
       "downloadLinks": [
         {
           "name": "Dump - AkiraBox",
@@ -443,49 +572,6 @@
         }
       ],
       "sizeBytes": 1073741824
-    },
-    {
-      "titleId": "PPSA01649",
-      "title": "Call of Duty Modern Warfare 4",
-      "version": "v01.113",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Call_of_Duty_MW4.avif",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA01649, v01.113, USA, 4.xx BackPort\nSize: 127GB\nCredits: Files: High-Speed007 & PSVIETHOA; Backport: DecKerr97; DLC: High-Speed007 & PSVIETHOA\nHow to play: Note: Campaign Only. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
-      "downloadLinks": [
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/5ciXnF3g#AkiraBox"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/5ciXnF3g#VikingFile"
-        },
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/5ciXnF3g#DataNodes"
-        },
-        {
-          "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/5ciXnF3g#FileKeeper"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://link-vault.org/c/O96nITsn#AkiraBox"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://link-vault.org/c/O96nITsn#VikingFile"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://link-vault.org/c/O96nITsn#DataNodes"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://link-vault.org/c/O96nITsn#FileKeeper"
-        }
-      ],
-      "sizeBytes": 136365211648
     },
     {
       "titleId": "PPSA36136",
@@ -37482,5 +37568,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-25T04:13:04.428Z"
+  "_generated": "2026-12-26T04:11:10.891Z"
 }
