@@ -3,6 +3,229 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA25717",
+      "title": "End of Abyss",
+      "version": "v01.019",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/End_of_Abyss.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25717, v01.019, ASIA, 4.xx BackPort + 5.xx BackPort\nSize: 9GB\nCredits: Files: b0mba1992; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPorts Folder included. About FPKG: 5.xx BackPort already included on Base, separated 4.xx BackPort & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/soRYx5W6#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/soRYx5W6#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/soRYx5W6#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/soRYx5W6#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/oBGZ6WaH#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/oBGZ6WaH#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/oBGZ6WaH#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/oBGZ6WaH#FileKeeper"
+        }
+      ],
+      "sizeBytes": 9663676416
+    },
+    {
+      "titleId": "PPSA08804",
+      "title": "Sonic Racing CrossWorlds Deluxe Edition",
+      "version": "v02.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/Sonic_Racing_CrossWorlds_Deluxe_Edition.avif",
+      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA08804, v02.000, JPN, 4.xx BackPort\nSize: 18GB\nCredits: Files: DespairOfHarmony; Backport: DecKerr97 GUI; DLC: DespairOfHarmony\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "DLC - DataNodes",
+          "url": "https://link-vault.org/c/xvy4wUPl#DataNodes"
+        },
+        {
+          "name": "DLC - DataVault",
+          "url": "https://link-vault.org/c/xvy4wUPl#DataVaults"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/QgAOnalH#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/QgAOnalH#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/QgAOnalH#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/QgAOnalH#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/uYgi3PE4#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/uYgi3PE4#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/uYgi3PE4#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/uYgi3PE4#FileKeeper"
+        }
+      ],
+      "sizeBytes": 19327352832
+    },
+    {
+      "titleId": "PPSA08604",
+      "title": "DreadOut 2",
+      "version": "v01.001.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DreadOut_2.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA08604, v01.001.001, ASIA, 4.xx BackPort\nSize: 17GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 8.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/6aNn665B#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/6aNn665B#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/6aNn665B#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/6aNn665B#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/WU8sovnt#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/WU8sovnt#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/WU8sovnt#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/WU8sovnt#FileKeeper"
+        }
+      ],
+      "sizeBytes": 18253611008
+    },
+    {
+      "titleId": "PPSA21629",
+      "title": "Green Hell",
+      "version": "v01.004",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Green_Hell.webp",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA21629, v01.004, EUR, 4.xx BackPort\nSize: 6GB\nCredits: Files: b0mba1992; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 8.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/H24JqIQB#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/H24JqIQB#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/H24JqIQB#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/H24JqIQB#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/LWCYTOkJ#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/LWCYTOkJ#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/LWCYTOkJ#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/LWCYTOkJ#FileKeeper"
+        }
+      ],
+      "sizeBytes": 6442450944
+    },
+    {
+      "titleId": "PPSA24516",
+      "title": "DREADOUT REMASTERED COLLECTION",
+      "version": "v01.000.002",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DREADOUT_REMASTERED_COLLECTION.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA24516, v01.000.002, EUR, 4.xx BackPort\nSize: 6GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/72V3mn6c#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/72V3mn6c#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/72V3mn6c#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/72V3mn6c#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/v4HPO2-o#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/v4HPO2-o#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/v4HPO2-o#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/v4HPO2-o#FileKeeper"
+        }
+      ],
+      "sizeBytes": 6442450944
+    },
+    {
       "titleId": "PPSA33221",
       "title": "Ereban Shadow Legacy",
       "version": "v01.000",
@@ -35430,37 +35653,6 @@
       "sizeBytes": 3221225472
     },
     {
-      "titleId": "PPSA08804",
-      "title": "Sonic Racing CrossWorlds Deluxe Edition",
-      "version": "v01.012",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/Sonic_Racing_CrossWorlds_Deluxe_Edition.avif",
-      "description": "Builds: DLC\nTags: PPSA08804, v01.012, JPN, 4.xx BackPork\nSize: 13GB\nCredits: Files: DUPLEX; Backport: BestPig; DLC: DUPLEX",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/2bJG8JjAg3OB/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/gm0vzC3dOv"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/h32njn6huep0"
-        },
-        {
-          "name": "DLC - AkiraBox",
-          "url": "https://akirabox.com/E9Qz9kpewmOL/file"
-        },
-        {
-          "name": "DLC - DataNodes",
-          "url": "https://datanodes.to/sq0hbw312vdi"
-        }
-      ],
-      "sizeBytes": 13958643712
-    },
-    {
       "titleId": "PPSA03351",
       "title": "The Callisto Protocol",
       "version": "v01.033",
@@ -37654,5 +37846,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-27T03:52:16.226Z"
+  "_generated": "2026-12-28T04:17:34.878Z"
 }
