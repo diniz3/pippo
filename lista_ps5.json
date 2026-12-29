@@ -3,6 +3,178 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA26394",
+      "title": "Formula Legends Deluxe Edition",
+      "version": "v02.007",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Formula_Legends_DE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA26394, v02.007, EUR, DLCs Merged, 4.xx BackPort\nSize: 36GB\nCredits: Files: PuCDoN; Backport: DecKerr97 GUI; DLC: PuCDoN\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/Vbcr9sLr#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/Vbcr9sLr#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/Vbcr9sLr#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/Vbcr9sLr#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/K1rx6pq9#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/K1rx6pq9#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/K1rx6pq9#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/K1rx6pq9#FileKeeper"
+        }
+      ],
+      "sizeBytes": 38654705664
+    },
+    {
+      "titleId": "PPSA26575",
+      "title": "Project Motor Racing Year 1",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Project_Motor_Racing_Y1.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA26575, v01.000, EUR, DLCs Merged, 4.xx BackPort\nSize: 43GB\nCredits: Files: Scene; Backport: DecKerr97 GUI; DLC: Pippo\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/k_XST1t2#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/k_XST1t2#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/k_XST1t2#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/k_XST1t2#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/p9wqxakB#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/p9wqxakB#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/p9wqxakB#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/p9wqxakB#FileKeeper"
+        }
+      ],
+      "sizeBytes": 46170898432
+    },
+    {
+      "titleId": "PPSA34569",
+      "title": "Rayman Origins Enhanced Edition",
+      "version": "v01.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Rayman_Origins_Enhanced_Edition.webp",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA34569, v01.001, EUR, 4.xx BackPort\nSize: 28GB\nCredits: Files: Sliptip & b0mba1992; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/KWSXpETT#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/KWSXpETT#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/KWSXpETT#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/KWSXpETT#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/khay8AvQ#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/khay8AvQ#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/khay8AvQ#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/khay8AvQ#FileKeeper"
+        }
+      ],
+      "sizeBytes": 30064771072
+    },
+    {
+      "titleId": "PPSA36865",
+      "title": "Mafia 3 Definitive Edition",
+      "version": "v01.002",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Mafia_3_Definitive_Edition.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA36865, v01.002, EUR, DLCs Merged, 4.xx BackPort\nSize: 56GB\nCredits: Files: Sliptip & b0mba1992; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 12.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/B4e6qm90#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/B4e6qm90#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/B4e6qm90#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/B4e6qm90#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Z75aboZm#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Z75aboZm#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Z75aboZm#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/Z75aboZm#FileKeeper"
+        }
+      ],
+      "sizeBytes": 60129542144
+    },
+    {
       "titleId": "PPSA25717",
       "title": "End of Abyss",
       "version": "v01.019",
@@ -15846,43 +16018,43 @@
       "downloadLinks": [
         {
           "name": "AkiraBox",
-          "url": "https://akirabox.com/Y2xm01ygq3RO/file"
+          "url": "https://link-vault.org/c/ynshHYKc#AkiraBox"
         },
         {
           "name": "VikingFile",
-          "url": "https://vikingfile.com/f/oc98GXf3s5"
+          "url": "https://link-vault.org/c/ynshHYKc#VikingFile"
         },
         {
           "name": "DataNodes",
-          "url": "https://datanodes.to/lhgai9no4eoj"
+          "url": "https://link-vault.org/c/ynshHYKc#DataNodes"
         },
         {
           "name": "FileKeeper",
-          "url": "https://filekeeper.net/qp9a9p329z35"
+          "url": "https://link-vault.org/c/ynshHYKc#FileKeeper"
         },
         {
           "name": "DataVault",
-          "url": "https://datavaults.co/lumwqxbk7mbp"
+          "url": "https://link-vault.org/c/ynshHYKc#DataVaults"
         },
         {
           "name": "Fpkg - AkiraBox",
-          "url": "https://akirabox.com/EL73g7L4939B/file"
+          "url": "https://link-vault.org/c/4GMq5kqA#AkiraBox"
         },
         {
           "name": "Fpkg - VikingFile",
-          "url": "https://vikingfile.com/f/AsPATCCFWF"
+          "url": "https://link-vault.org/c/4GMq5kqA#VikingFile"
         },
         {
           "name": "Fpkg - DataNodes",
-          "url": "https://datanodes.to/bmmcvz6zvu0j"
+          "url": "https://link-vault.org/c/4GMq5kqA#DataNodes"
         },
         {
           "name": "Fpkg - FileKeeper",
-          "url": "https://filekeeper.net/xp96k13l5ks8"
+          "url": "https://link-vault.org/c/4GMq5kqA#FileKeeper"
         },
         {
           "name": "Fpkg - DataVault",
-          "url": "https://datavaults.co/p270bt3no68o"
+          "url": "https://link-vault.org/c/4GMq5kqA#DataVaults"
         }
       ],
       "sizeBytes": 180388626432
@@ -37846,5 +38018,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-28T04:17:34.878Z"
+  "_generated": "2026-12-29T05:35:45.005Z"
 }
