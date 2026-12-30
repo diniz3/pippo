@@ -3,6 +3,307 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA04018",
+      "title": "The Witcher 3 Wild Hunt Remastered",
+      "version": "v05.000.600",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Witcher_3_Wild_Hunt_Remastered.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA04018, v05.000.600, EUR, DLCs Merged, 4.xx BackPort\nSize: 125GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: b0mba1992\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/EtrIjqxN#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/EtrIjqxN#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/EtrIjqxN#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/EtrIjqxN#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/AYG6Yf9c#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/AYG6Yf9c#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/AYG6Yf9c#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/AYG6Yf9c#FileKeeper"
+        }
+      ],
+      "sizeBytes": 134217728000
+    },
+    {
+      "titleId": "PPSA23372",
+      "title": "REANIMAL Deluxe Edition",
+      "version": "v01.000.014",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/REANIMAL_DE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA23372, v01.000.014, EUR, DLCs Merged, 4.xx BackPort\nSize: 37GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: b0mba1992\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/oGT2hUaQ#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/oGT2hUaQ#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/oGT2hUaQ#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/oGT2hUaQ#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/qt5p5hrb#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/qt5p5hrb#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/qt5p5hrb#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/qt5p5hrb#FileKeeper"
+        }
+      ],
+      "sizeBytes": 39728447488
+    },
+    {
+      "titleId": "PPSA20397",
+      "title": "Assassins Creed Shadows Premium Edition",
+      "version": "v01.023.086",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Assassins_Creed_Shadows_PE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA20397, v01.023.086, EUR, DLCs Merged, 4.xx BackPort\nSize: 331GB\nCredits: Files: b0mba1992; Backport: DecKerr97 GUI; DLC: b0mba1992\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/zghHt87k#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/zghHt87k#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/zghHt87k#FileKeeper"
+        },
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/zghHt87k#AkiraBox"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/nadbSV3J#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/nadbSV3J#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/nadbSV3J#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/nadbSV3J#FileKeeper"
+        }
+      ],
+      "sizeBytes": 355408543744
+    },
+    {
+      "titleId": "PPSA24096",
+      "title": "Cronos The New Dawn Final Countdown Edition",
+      "version": "v01.015",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Cronos_The_New_Dawn_FCE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA24096, v01.015, EUR, DLCs Merged, 4.xx BackPort\nSize: 43GB\nCredits: Files: High-Speed007; Backport: DecKerr97 GUI; DLC: Scene\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/SLPsryRv#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/SLPsryRv#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/SLPsryRv#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/SLPsryRv#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Hw5JNIFt#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Hw5JNIFt#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Hw5JNIFt#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/Hw5JNIFt#FileKeeper"
+        }
+      ],
+      "sizeBytes": 46170898432
+    },
+    {
+      "titleId": "PPSA41320",
+      "title": "Yooka Laylee and the Impossible Lair Definitive Edition",
+      "version": "v01.000.002",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Yooka_Laylee_and_the_Impossible_Lair_DE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA41320, v01.000.002, EUR, 4.xx BackPort\nSize: 6GB\nCredits: Files: b0mba1992; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/JI2Ci5Bw#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/JI2Ci5Bw#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/JI2Ci5Bw#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/JI2Ci5Bw#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/4Ndnxj8n#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/4Ndnxj8n#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/4Ndnxj8n#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/4Ndnxj8n#FileKeeper"
+        }
+      ],
+      "sizeBytes": 6442450944
+    },
+    {
+      "titleId": "PPSA24062",
+      "title": "FAIRY TAIL 2",
+      "version": "v01.004.003",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/FAIRY_TAIL_2.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA24062, v01.004.003, EUR, 4.xx BackPort\nSize: 45GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/YcIJRWLt#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/YcIJRWLt#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/YcIJRWLt#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/YcIJRWLt#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/CzQaX9ln#AkiraBox"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/CzQaX9ln#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/CzQaX9ln#FileKeeper"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/CzQaX9ln#DataVaults"
+        }
+      ],
+      "sizeBytes": 48318382080
+    },
+    {
+      "titleId": "PPSA23677",
+      "title": "Planet of Lana 2",
+      "version": "v02.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Planet_of_Lana_2.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA23677, v02.000, EUR, 4.xx BackPort\nSize: 40GB\nCredits: Files: DUPLEX; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/HVj-SQOU#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/HVj-SQOU#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/HVj-SQOU#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/HVj-SQOU#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/Rb7A4RuU#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/Rb7A4RuU#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/Rb7A4RuU#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/Rb7A4RuU#FileKeeper"
+        }
+      ],
+      "sizeBytes": 42949672960
+    },
+    {
       "titleId": "PPSA26394",
       "title": "Formula Legends Deluxe Edition",
       "version": "v02.007",
@@ -611,61 +912,6 @@
         }
       ],
       "sizeBytes": 3221225472
-    },
-    {
-      "titleId": "PPSA20397",
-      "title": "Assassins Creed Shadows Premium Edition",
-      "version": "v01.023.086",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Assassins_Creed_Shadows_PE.avif",
-      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA20397, v01.023.086, EUR, 4.xx BackPort\nSize: 331GB\nCredits: Files: Barquillo; Backport: DecKerr97 GUI; DLC: b0mba1992 & DUPLEX\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 10.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
-      "downloadLinks": [
-        {
-          "name": "DLC - FileKeeper",
-          "url": "https://link-vault.org/c/siZba1X2#FileKeeper"
-        },
-        {
-          "name": "DLC - DataNodes",
-          "url": "https://link-vault.org/c/siZba1X2#DataNodes"
-        },
-        {
-          "name": "DLC - DataVault",
-          "url": "https://link-vault.org/c/siZba1X2#DataVaults"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/zghHt87k#VikingFile"
-        },
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/zghHt87k#DataNodes"
-        },
-        {
-          "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/zghHt87k#FileKeeper"
-        },
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/zghHt87k#AkiraBox"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://link-vault.org/c/nadbSV3J#AkiraBox"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://link-vault.org/c/nadbSV3J#VikingFile"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://link-vault.org/c/nadbSV3J#DataNodes"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://link-vault.org/c/nadbSV3J#FileKeeper"
-        }
-      ],
-      "sizeBytes": 355408543744
     },
     {
       "titleId": "PPSA07520",
@@ -11283,57 +11529,6 @@
         }
       ],
       "sizeBytes": 17179869184
-    },
-    {
-      "titleId": "PPSA23372",
-      "title": "REANIMAL Deluxe Edition",
-      "version": "v01.000.012",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/REANIMAL_DE.avif",
-      "description": "Builds: DLC, Dump, Fpkg\nTags: PPSA23372, v01.000.012, EUR, 4.xx BackPort\nSize: 34GB\nCredits: Files: DecKerr97 & jhonny2k4; Backport: DecKerr97 & jhonny2k4; DLC: Pippo\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
-      "downloadLinks": [
-        {
-          "name": "DLC - DataNodes",
-          "url": "https://link-vault.org/c/xUc5tgF8#DataNodes"
-        },
-        {
-          "name": "DLC - DataVault",
-          "url": "https://link-vault.org/c/xUc5tgF8#DataVaults"
-        },
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/XLx3Cx-J#DataNodes"
-        },
-        {
-          "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/XLx3Cx-J#FileKeeper"
-        },
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/XLx3Cx-J#AkiraBox"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/XLx3Cx-J#VikingFile"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://link-vault.org/c/3xybIBvV#AkiraBox"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://link-vault.org/c/3xybIBvV#VikingFile"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://link-vault.org/c/3xybIBvV#DataNodes"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://link-vault.org/c/3xybIBvV#FileKeeper"
-        }
-      ],
-      "sizeBytes": 36507222016
     },
     {
       "titleId": "PPSA22013",
@@ -29498,37 +29693,6 @@
       "sizeBytes": 8589934592
     },
     {
-      "titleId": "PPSA03977",
-      "title": "The Witcher 3 Wild Hunt Complete Edition",
-      "version": "v04.040.100",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/The_Witcher_3.webp",
-      "description": "Tags: PPSA03977, v04.040.100, EUR, 4.xx BackPort\nSize: 118GB\nCredits: Files: drakmor & SiESPTA; Backport: Satanic\nHow to play: All Languages are included. Tested on 4.50 - 10.40, game fixed on high fw.",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/0rpmvQoOgGRg/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/UhyFhcwDF2"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/91qeiwahyzqg"
-        },
-        {
-          "name": "FileKeeper",
-          "url": "https://filekeeper.net/sv9j1iv2mifa"
-        },
-        {
-          "name": "DataVault",
-          "url": "https://datavaults.co/emsh85lvwrhy"
-        }
-      ],
-      "sizeBytes": 126701535232
-    },
-    {
       "titleId": "PPSA20800",
       "title": "Metaphor ReFantazio",
       "version": "v01.013",
@@ -34942,29 +35106,6 @@
       "sizeBytes": 33285996544
     },
     {
-      "titleId": "PPSA24096",
-      "title": "Cronos The New Dawn",
-      "version": "v01.010",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Cronos_The_New_Dawn.png",
-      "description": "Tags: PPSA24096, v01.010, EUR, 4.xx BackPork\nSize: 34GB\nCredits: Files: High-Speed007; Backport: BestPig",
-      "downloadLinks": [
-        {
-          "name": "AkiraBox",
-          "url": "https://akirabox.com/0Pdzy9oXkzeA/file"
-        },
-        {
-          "name": "VikingFile",
-          "url": "https://vikingfile.com/f/pOAGcQylOt"
-        },
-        {
-          "name": "DataNodes",
-          "url": "https://datanodes.to/k8alxwftqkpq"
-        }
-      ],
-      "sizeBytes": 36507222016
-    },
-    {
       "titleId": "PPSA17942",
       "title": "Dragon Quest VII Reimagined",
       "version": "v01.001",
@@ -38018,5 +38159,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-29T05:35:45.005Z"
+  "_generated": "2026-12-30T04:35:57.031Z"
 }
