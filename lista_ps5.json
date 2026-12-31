@@ -8,42 +8,81 @@
       "version": "v05.000.600",
       "category": "game",
       "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Witcher_3_Wild_Hunt_Remastered.avif",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA04018, v05.000.600, EUR, DLCs Merged, 4.xx BackPort\nSize: 125GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: b0mba1992\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA04018, v05.000.600, EUR, DLCs Merged, 4.xx BackPort\nSize: 128GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: b0mba1992\nHow to play: Note: All Audio Langs are included. FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
       "downloadLinks": [
         {
-          "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/EtrIjqxN#AkiraBox"
-        },
-        {
           "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/EtrIjqxN#VikingFile"
+          "url": "https://link-vault.org/c/Hwp06T92#VikingFile"
         },
         {
           "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/EtrIjqxN#DataNodes"
+          "url": "https://link-vault.org/c/Hwp06T92#DataNodes"
         },
         {
           "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/EtrIjqxN#FileKeeper"
+          "url": "https://link-vault.org/c/Hwp06T92#FileKeeper"
         },
         {
           "name": "Fpkg - AkiraBox",
-          "url": "https://link-vault.org/c/AYG6Yf9c#AkiraBox"
+          "url": "https://link-vault.org/c/q2VXkyRg#AkiraBox"
         },
         {
           "name": "Fpkg - VikingFile",
-          "url": "https://link-vault.org/c/AYG6Yf9c#VikingFile"
+          "url": "https://link-vault.org/c/q2VXkyRg#VikingFile"
         },
         {
           "name": "Fpkg - DataNodes",
-          "url": "https://link-vault.org/c/AYG6Yf9c#DataNodes"
+          "url": "https://link-vault.org/c/q2VXkyRg#DataNodes"
         },
         {
           "name": "Fpkg - FileKeeper",
-          "url": "https://link-vault.org/c/AYG6Yf9c#FileKeeper"
+          "url": "https://link-vault.org/c/q2VXkyRg#FileKeeper"
         }
       ],
-      "sizeBytes": 134217728000
+      "sizeBytes": 137438953472
+    },
+    {
+      "titleId": "PPSA25286",
+      "title": "Crimson Desert Enhanced Deluxe Edition",
+      "version": "v01.000.828",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Crimson_Desert_Enhanced_DE.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA25286, v01.000.828, USA, DLCs Merged, 4.xx BackPort\nSize: 234GB\nCredits: Files: b0mba1992; Backport: DecKerr97; DLC: b0mba1992\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/xY9rkvQ5#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/xY9rkvQ5#VikingFile"
+        },
+        {
+          "name": "Dump - DataNodes",
+          "url": "https://link-vault.org/c/xY9rkvQ5#DataNodes"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/xY9rkvQ5#FileKeeper"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/hRH-JXfS#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/hRH-JXfS#VikingFile"
+        },
+        {
+          "name": "Fpkg - DataNodes",
+          "url": "https://link-vault.org/c/hRH-JXfS#DataNodes"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/hRH-JXfS#FileKeeper"
+        }
+      ],
+      "sizeBytes": 251255586816
     },
     {
       "titleId": "PPSA23372",
@@ -8049,49 +8088,6 @@
         }
       ],
       "sizeBytes": 39728447488
-    },
-    {
-      "titleId": "PPSA25286",
-      "title": "Crimson Desert Enhanced",
-      "version": "v01.000.568",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Crimson_Desert_Enhanced.avif",
-      "description": "Builds: Dump, Fpkg\nTags: PPSA25286, v01.000.568, USA, 4.xx BackPort\nSize: 190GB\nCredits: Files: DecKerr97 & L3G3ND44; Backport: DecKerr97 & L3G3ND44 & Dmitry\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 11.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base (Fixed for 4.xx), separated Original Files PKG included.",
-      "downloadLinks": [
-        {
-          "name": "Dump - DataNodes",
-          "url": "https://link-vault.org/c/75mnND4o#DataNodes"
-        },
-        {
-          "name": "Dump - FileKeeper",
-          "url": "https://link-vault.org/c/75mnND4o#FileKeeper"
-        },
-        {
-          "name": "Dump - AkiraBox",
-          "url": "https://link-vault.org/c/75mnND4o#AkiraBox"
-        },
-        {
-          "name": "Dump - VikingFile",
-          "url": "https://link-vault.org/c/75mnND4o#VikingFile"
-        },
-        {
-          "name": "Fpkg - AkiraBox",
-          "url": "https://link-vault.org/c/1RhV1n0w#AkiraBox"
-        },
-        {
-          "name": "Fpkg - VikingFile",
-          "url": "https://link-vault.org/c/1RhV1n0w#VikingFile"
-        },
-        {
-          "name": "Fpkg - DataNodes",
-          "url": "https://link-vault.org/c/1RhV1n0w#DataNodes"
-        },
-        {
-          "name": "Fpkg - FileKeeper",
-          "url": "https://link-vault.org/c/1RhV1n0w#FileKeeper"
-        }
-      ],
-      "sizeBytes": 204010946560
     },
     {
       "titleId": "PPSA34619",
@@ -38159,5 +38155,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2026-12-30T04:35:57.031Z"
+  "_generated": "2026-12-31T04:42:20.993Z"
 }
