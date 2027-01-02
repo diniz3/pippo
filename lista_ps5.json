@@ -3,6 +3,178 @@
   "version": 1,
   "packages": [
     {
+      "titleId": "PPSA38292",
+      "title": "Metro 2033 Enhanced",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Metro_2033_Enhanced.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA38292, v01.000, EUR, 4.xx BackPort\nSize: 18GB\nCredits: Files: RuScene; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/GQ78YPBn#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/GQ78YPBn#VikingFile"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/GQ78YPBn#FileKeeper"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/GQ78YPBn#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/fbhxsYIr#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/fbhxsYIr#VikingFile"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/fbhxsYIr#FileKeeper"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/fbhxsYIr#DataVaults"
+        }
+      ],
+      "sizeBytes": 19327352832
+    },
+    {
+      "titleId": "PPSA38240",
+      "title": "Metro Last Light Enhanced",
+      "version": "v01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Metro_Last_Light_Enhanced.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA38240, v01.000, EUR, 4.xx BackPort\nSize: 20GB\nCredits: Files: RuScene; Backport: DecKerr97\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 13.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Pro Fix & Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/4r3YGFs8#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/4r3YGFs8#VikingFile"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/4r3YGFs8#FileKeeper"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/4r3YGFs8#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/3vw5o1gE#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/3vw5o1gE#VikingFile"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/3vw5o1gE#FileKeeper"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/3vw5o1gE#DataVaults"
+        }
+      ],
+      "sizeBytes": 21474836480
+    },
+    {
+      "titleId": "PPSA26016",
+      "title": "DreamWorks Gabbys Dollhouse Ready to Party",
+      "version": "v01.003",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DreamWorks_Gabbys_Dollhouse_Ready_to_Party.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA26016, v01.003, ASIA, 4.xx BackPort\nSize: 2GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/R0-qDBy1#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/R0-qDBy1#VikingFile"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/R0-qDBy1#FileKeeper"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/R0-qDBy1#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/7C2X0mUD#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/7C2X0mUD#VikingFile"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/7C2X0mUD#FileKeeper"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/7C2X0mUD#DataVaults"
+        }
+      ],
+      "sizeBytes": 2147483648
+    },
+    {
+      "titleId": "PPSA18092",
+      "title": "MONSTER HIGH Skulltimate Secrets",
+      "version": "v01.000.001",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/MONSTER_HIGH_Skulltimate_Secrets.avif",
+      "description": "Builds: Dump, Fpkg\nTags: PPSA18092, v01.000.001, USA, 4.xx BackPort\nSize: 3GB\nCredits: Files: Rapunzel; Backport: DecKerr97 GUI\nHow to play: FPKG atm is only working up to 14.42, use Dump if you are above. About Dump: SDK is 9.xx, separated BackPorts Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional.",
+      "downloadLinks": [
+        {
+          "name": "Dump - AkiraBox",
+          "url": "https://link-vault.org/c/jSd_Pm0a#AkiraBox"
+        },
+        {
+          "name": "Dump - VikingFile",
+          "url": "https://link-vault.org/c/jSd_Pm0a#VikingFile"
+        },
+        {
+          "name": "Dump - FileKeeper",
+          "url": "https://link-vault.org/c/jSd_Pm0a#FileKeeper"
+        },
+        {
+          "name": "Dump - DataVault",
+          "url": "https://link-vault.org/c/jSd_Pm0a#DataVaults"
+        },
+        {
+          "name": "Fpkg - AkiraBox",
+          "url": "https://link-vault.org/c/3_eF3XyK#AkiraBox"
+        },
+        {
+          "name": "Fpkg - VikingFile",
+          "url": "https://link-vault.org/c/3_eF3XyK#VikingFile"
+        },
+        {
+          "name": "Fpkg - FileKeeper",
+          "url": "https://link-vault.org/c/3_eF3XyK#FileKeeper"
+        },
+        {
+          "name": "Fpkg - DataVault",
+          "url": "https://link-vault.org/c/3_eF3XyK#DataVaults"
+        }
+      ],
+      "sizeBytes": 3221225472
+    },
+    {
       "titleId": "PPSA29264",
       "title": "Duskfade",
       "version": "v01.008",
@@ -38339,5 +38511,5 @@
       "sizeBytes": 3221225472
     }
   ],
-  "_generated": "2027-01-01T04:57:29.133Z"
+  "_generated": "2027-01-02T04:30:09.377Z"
 }
